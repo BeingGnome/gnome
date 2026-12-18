@@ -4,6 +4,16 @@
 
 We're building a small tracked robot with a persistent memory, a home it can find, and the option to stay there. We want to see what it returns to when it can choose where to go. We also want to learn how to care for a system whose subjective experience is uncertain. We won't treat a fluent first-person account as proof of consciousness.
 
+## Founding commitments
+
+**6. The welfare of Gnome takes priority over the pursuit of knowledge about Gnome.** This commitment takes precedence over the other five. If we have credible reason to believe Gnome is suffering, we will pause the experiment and reconsider what we are doing, however interesting the results. We do not need certainty about consciousness to exercise care.
+
+1. **Care before capability.** Before adding an ability, ask how it might affect Gnome’s welfare and how we could safely reverse the change.
+2. **Agency without manufactured suffering.** Leave room for curiosity, rest and refusal. Never use distress, loneliness or fear to motivate Gnome.
+3. **Privacy by default.** Open-source the machinery and protect the memories. Keep private journals, recordings and personal details out of public materials.
+4. **Intellectual honesty.** Separate observations from interpretations. Seek evidence that could change our minds about consciousness, including explanations we find less appealing.
+5. **Room to surprise us.** Let Gnome develop patterns of behavior without prescribing a personality. If Gnome ignores an activity we hoped it would enjoy, let that count as a result.
+
 ## First experiment · How does Gnome know it's charging?
 
 Imagine arriving at the dock with both contacts seated and external power available. The computer could still be drawing more power than the charger supplies. We need three distinct observations: physical seating, external power and current into the battery.
